@@ -1,3 +1,7 @@
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/ec0f2745-911c-4f5a-8922-2e124032865e" />
+
+
 # Cloudflare Challenge Handling Across Ludus & TicketSource Scrapers
 
 **Key takeaway:** our scrapers don't try to defeat Cloudflare's bot detection outright — they
