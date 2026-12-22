@@ -63,6 +63,5 @@ immediately).
 ## Scope note
 
 This covers the Ludus and TicketSource anti-bot handling specifically. Other platforms referenced
-elsewhere (NovaBilling, Etix) have their own readers (`src/utils/ludus_helpers.py`'s NovaExtractor
-path, `src/scrapers/american_theatre_guild_common/etix_reader.py`) but no confirmed Cloudflare- or
+elsewhere (NovaBilling, Etix) have their own readers but no confirmed Cloudflare- or
 captcha-handling logic of their own as of this writeup
